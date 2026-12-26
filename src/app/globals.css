@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-cairo), system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+@media (max-width: 767px) {
+  body {
+    padding-bottom: 76px;
+  }
+}
+
+.hero-overlay {
+  background: linear-gradient(270deg, rgba(6, 46, 38, 0.92) 0%, rgba(6, 46, 38, 0.75) 55%, rgba(6, 46, 38, 0.35) 100%);
+}
